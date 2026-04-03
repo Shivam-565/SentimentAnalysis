@@ -321,13 +321,6 @@ Arousal MAE: 0.621
 - API endpoints for external integration
 - Model versioning and comparison
 
-## Notes
-
-- Ensure dataset file path is correct before training
-- Model files must be in the same directory as `app.py`
-- For legacy version, adjust file paths accordingly (use `../dataset/`)
-- Text vectorizer is dataset-specific; retrain if using different data
-
 ## License
 
 This project uses the EmoBank dataset. Refer to the dataset documentation for usage rights and citations.
